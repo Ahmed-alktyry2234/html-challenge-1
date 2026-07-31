@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     fieldset {
+        width: 500px;
+        margin: auto;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .btn {
+        text-align: center;
+    }
+    button {
+    width: 400px;
+    height: 30px;
+    font-size: 15px;
+}
+</style>
+<body>
+    <form action="#" method="post" style="width: 100%;height: 700%;">
+        <fieldset>
+            <legend>Contact Form</legend>
+
+            <label for="fullname">Full Name</label><br>
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="John Doe"
+                required
+            >
+            <br><br>
+
+            <label for="email">Email Address</label><br>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@company.com"
+                required
+            >
+            <br><br>
+
+            <label for="phone">Phone Number</label><br>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+1 (555) 1234-567"
+                required
+            >
+            <br><br>
+
+            <label for="message">Your Message</label><br>
+            <textarea
+                id="message"
+                name="message"
+                rows="6"
+                cols="50"
+                placeholder="Your Message"
+                required
+            ></textarea>
+            <br><br>
+
+           <div class="btn">
+    <button type="submit">Send Message</button>
+</div>
+
+        </fieldset>
+    </form>
+</body>
+</html>
